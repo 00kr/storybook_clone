@@ -1,0 +1,69 @@
+@import url('https://fonts.googleapis.com/css2?family=Nunito+Sans:opsz,wght@6..12,400;600;700;800&display=swap');
+
+:root {
+  --sb-pink: #FF4785;
+  --sb-blue: #1EA7FD;
+  /* Darker background to match screenshot 2 deeper black/blue */
+  --sb-dark-bg: #02040A;
+  --sb-text: #FFFFFF;
+  --sb-text-muted: #94A3B8;
+  --sb-border: #1E293B;
+}
+
+body {
+  margin: 0;
+  font-family: 'Nunito Sans', sans-serif;
+  /* Update to Nunito Sans */
+  background-color: var(--sb-dark-bg);
+  color: var(--sb-text);
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Background Gradient Glow - Adjusted for top-center pink/orange glow */
+body::before {
+  content: '';
+  position: absolute;
+  top: -150px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 120%;
+  height: 700px;
+  /* More complex gradient to match the vibrant sunset-like glow */
+  background: radial-gradient(ellipse at center, rgba(255, 71, 133, 0.3) 0%, rgba(255, 100, 100, 0.1) 40%, rgba(2, 4, 10, 0) 70%);
+  z-index: -1;
+  pointer-events: none;
+  filter: blur(40px);
+}
+
+/* Second glow layer for the orange tint */
+body::after {
+  content: '';
+  position: absolute;
+  top: -200px;
+  left: 60%;
+  transform: translateX(-50%);
+  width: 80%;
+  height: 600px;
+  background: radial-gradient(ellipse at center, rgba(255, 120, 80, 0.2) 0%, rgba(0, 0, 0, 0) 60%);
+  z-index: -1;
+  pointer-events: none;
+  filter: blur(60px);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+  transition: color 0.2s;
+}
+
+button {
+  cursor: pointer;
+  border: none;
+  background: none;
+  font-family: inherit;
+}

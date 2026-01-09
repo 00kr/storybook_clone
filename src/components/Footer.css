@@ -1,0 +1,269 @@
+.footer {
+    background-color: #02040A;
+    color: #FFFFFF;
+    padding: 80px 24px 40px;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    font-size: 0.9rem;
+}
+
+.footer-container {
+    max-width: 1300px;
+    margin: 0 auto;
+}
+
+/* Community Channels Grid */
+.footer-channels {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 40px;
+    margin-bottom: 80px;
+}
+
+.channel-box {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.channel-icon {
+    margin-bottom: 20px;
+    color: var(--sb-text-muted);
+}
+
+.channel-icon.github {
+    color: #fff;
+}
+
+.channel-icon.discord {
+    color: #5865F2;
+}
+
+.channel-icon.youtube {
+    color: #FF0000;
+}
+
+.social-icons-compact {
+    display: flex;
+    gap: 12px;
+    color: #fff;
+}
+
+.channel-box p {
+    color: var(--sb-text-muted);
+    font-size: 0.85rem;
+    line-height: 1.5;
+    margin: 0 0 20px;
+}
+
+.footer-btn {
+    padding: 8px 16px;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 999px;
+    color: #fff;
+    font-size: 0.8rem;
+    font-weight: 700;
+    margin-bottom: 20px;
+    transition: background 0.2s;
+}
+
+.footer-btn:hover {
+    background: rgba(255, 255, 255, 0.05);
+}
+
+.social-cta-row {
+    display: flex;
+    gap: 12px;
+}
+
+.channel-stat {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.stat-value {
+    font-weight: 700;
+    font-size: 0.8rem;
+}
+
+.stat-label {
+    font-size: 0.75rem;
+    color: var(--sb-text-muted);
+}
+
+.footer-separator {
+    height: 1px;
+    background: rgba(255, 255, 255, 0.1);
+    margin-bottom: 60px;
+}
+
+/* Newsletter & Social Row */
+.footer-cta-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 60px;
+}
+
+.newsletter-section h4 {
+    margin: 0 0 16px;
+    font-size: 0.85rem;
+    font-weight: 700;
+    color: var(--sb-text-muted);
+}
+
+.newsletter-form {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.newsletter-form input {
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 4px;
+    padding: 8px 12px;
+    color: #fff;
+    width: 250px;
+}
+
+.subscribe-btn {
+    background: var(--sb-blue);
+    color: #fff;
+    padding: 8px 16px;
+    border-radius: 4px;
+    font-weight: 700;
+    font-size: 0.85rem;
+}
+
+.subscriber-count {
+    color: var(--sb-text-muted);
+    font-size: 0.8rem;
+    margin-left: 12px;
+}
+
+.footer-social-links {
+    display: flex;
+    gap: 16px;
+}
+
+.footer-social-links a {
+    color: var(--sb-text-muted);
+    transition: color 0.2s;
+    background: rgba(255, 255, 255, 0.05);
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.footer-social-links a:hover {
+    color: #fff;
+}
+
+/* Links Grid */
+.footer-links {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 40px;
+    margin-bottom: 100px;
+}
+
+.link-column h5 {
+    font-size: 0.8rem;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+.link-column a {
+    display: block;
+    color: var(--sb-text-muted);
+    font-size: 0.85rem;
+    margin-bottom: 12px;
+}
+
+.link-column a:hover {
+    color: #fff;
+}
+
+/* Bottom Bar */
+.footer-bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: 40px;
+    border-top: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.bottom-logos {
+    display: flex;
+    gap: 40px;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.brand-icon {
+    width: 20px;
+    height: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 900;
+    border-radius: 2px;
+    font-size: 0.7rem;
+}
+
+.brand-icon.pink {
+    background-color: var(--sb-pink);
+    color: #fff;
+}
+
+.brand-icon.yellow {
+    color: #f9d423;
+    font-size: 1.2rem;
+}
+
+.brand-name {
+    font-weight: 700;
+    font-size: 0.9rem;
+    text-transform: lowercase;
+}
+
+.bottom-credit {
+    font-size: 0.75rem;
+    color: var(--sb-text-muted);
+}
+
+.netlify-link {
+    color: #fff;
+    font-weight: 600;
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+
+    .footer-channels,
+    .footer-links {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 768px) {
+    .footer-cta-row {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 30px;
+    }
+
+    .footer-bottom {
+        flex-direction: column;
+        gap: 20px;
+        align-items: flex-start;
+    }
+}

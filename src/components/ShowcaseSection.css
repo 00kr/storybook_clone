@@ -1,0 +1,216 @@
+.showcase-section {
+    width: 100%;
+    max-width: 1300px;
+    margin: 0 auto;
+    padding: 60px 24px;
+    color: #fff;
+}
+
+.showcase-header {
+    margin-bottom: 24px;
+}
+
+.showcase-header h2 {
+    font-size: 1.1rem;
+    font-weight: 700;
+    color: var(--sb-text-muted);
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    margin-bottom: 24px;
+}
+
+/* Top Navigation Indicator */
+.showcase-top-nav {
+    width: 100%;
+    margin-bottom: 32px;
+}
+
+.showcase-indicator {
+    width: 100%;
+    height: 4px;
+    /* Slightly thicker for visibility as a bar */
+    background: rgba(202, 197, 197, 0.966);
+    position: relative;
+    border-radius: 2px;
+}
+
+.indicator-segment {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 30%;
+    /* Adjusted to match visible scroll area */
+    height: 100%;
+    background: rgba(240, 237, 237, 0.973);
+    border-radius: 2px;
+    transition: left 0.15s ease-out;
+    /* Smooth movement */
+}
+
+/* Brands Row */
+.showcase-grid-container {
+    padding: 10px 0;
+}
+
+.showcase-grid {
+    display: flex;
+    overflow-x: auto;
+    gap: 12px;
+    padding-bottom: 20px;
+    scrollbar-width: none;
+}
+
+.showcase-grid::-webkit-scrollbar {
+    display: none;
+}
+
+.showcase-box {
+    min-width: 180px;
+    height: 140px;
+    border-radius: 4px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 16px;
+    text-align: center;
+    flex-shrink: 0;
+    transition: transform 0.2s;
+    cursor: pointer;
+    overflow: hidden;
+}
+
+.showcase-box.has-image {
+    padding: 0;
+}
+
+.brand-image-full {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+/* Middle Slider Bar */
+.showcase-slider-bar {
+    display: flex;
+    align-items: center;
+    width: 100%;
+    margin: 30px 0 60px;
+    position: relative;
+}
+
+.slider-line {
+    flex: 1;
+    height: 1px;
+    background: rgba(255, 255, 255, 0.15);
+}
+
+.slider-arrow {
+    color: #fff;
+    font-size: 0.9rem;
+    cursor: pointer;
+    width: 24px;
+    height: 24px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 2px;
+    transition: background 0.2s;
+}
+
+.slider-arrow:hover {
+    background: rgba(212, 207, 207, 0.918);
+}
+
+.slider-arrow.prev {
+    margin-right: 12px;
+}
+
+.slider-arrow.next {
+    margin-left: 12px;
+}
+
+.showcase-box:hover {
+    transform: translateY(-4px);
+}
+
+.showcase-box-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+}
+
+.showcase-logo-icon {
+    font-size: 1.8rem;
+    font-weight: 800;
+}
+
+.showcase-brand-name {
+    font-size: 0.75rem;
+    font-weight: 700;
+    line-height: 1.2;
+}
+
+/* Cards Row */
+.showcase-cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+    margin-top: 40px;
+}
+
+.showcase-card {
+    background: #c5bebe;
+    border-radius: 8px;
+    overflow: hidden;
+    aspect-ratio: 16/9;
+    box-shadow: 0 4px 20px rgba(219, 215, 215, 0.932);
+}
+
+.card-media-placeholder {
+    width: 100%;
+    height: 100%;
+    background: #7c7979;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.card-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.media-mockup {
+    width: 100%;
+    height: 100%;
+    background-size: cover;
+    background-position: center;
+}
+
+/* Giving some base colors/gradients to mockups to resemble screenshot */
+.mockup-1 {
+    background: linear-gradient(135deg, #4b6cb7 0%, #182848 100%);
+    opacity: 0.8;
+}
+
+.mockup-2 {
+    background: linear-gradient(135deg, #00b09b 0%, #96c93d 100%);
+    opacity: 0.8;
+}
+
+.mockup-3 {
+    background: linear-gradient(135deg, #f83600 0%, #f9d423 100%);
+    opacity: 0.8;
+}
+
+/* Mobile Responsive */
+@media (max-width: 768px) {
+    .showcase-cards {
+        grid-template-columns: 1fr;
+    }
+}

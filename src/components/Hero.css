@@ -1,0 +1,131 @@
+.hero-container {
+    /* Match the header's max-width and margins to align left edge */
+    max-width: 1300px;
+    margin: 0 auto;
+    padding: 80px 24px 40px;
+    /* Match header padding-x */
+    position: relative;
+    min-height: 60vh;
+    display: flex;
+    align-items: center;
+    /* Vertically center */
+    justify-content: flex-start;
+    /* Horizontally start (left) */
+}
+
+.hero-content {
+    max-width: 850px;
+    /* Allow enough width for the single line title */
+    width: 100%;
+}
+
+.hero-title {
+    font-size: 3.75rem;
+    /* Slightly larger */
+    font-weight: 800;
+    line-height: 1.1;
+    margin-bottom: 24px;
+    color: #fffbfb;
+    letter-spacing: -0.02em;
+}
+
+.hero-subtitle {
+    font-size: 1.1rem;
+    line-height: 1.6;
+    color: var(--sb-text-muted);
+    max-width: 640px;
+    margin-bottom: 40px;
+}
+
+.hero-actions {
+    display: flex;
+    gap: 16px;
+    align-items: center;
+    margin-bottom: 56px;
+}
+
+.btn-primary {
+    background-color: #faf8f8;
+    color: #000;
+    font-weight: 800;
+    padding: 14px 28px;
+    border-radius: 9999px;
+    font-size: 1rem;
+    transition: all 0.2s;
+}
+
+.btn-primary:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 4px 12px rgba(235, 233, 233, 0.2);
+}
+
+.command-block {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 14px 24px;
+    border: 1px solid var(--sb-border);
+    border-radius: 9999px;
+    color: var(--sb-text);
+    font-family: 'ui-monospace', 'SFMono-Regular', 'Menlo', 'Monaco', 'Consolas', monospace;
+    font-size: 0.9rem;
+    cursor: pointer;
+    background: rgba(255, 255, 255, 0.03);
+    transition: all 0.2s;
+}
+
+.command-block:hover {
+    background: rgba(255, 255, 255, 0.08);
+    border-color: var(--sb-text-muted);
+}
+
+.hero-stats {
+    display: flex;
+    gap: 60px;
+}
+
+.stat-item {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.stat-value {
+    font-size: 1.1rem;
+    font-weight: 800;
+    color: var(--sb-text);
+}
+
+.stat-label {
+    font-size: 0.8rem;
+    color: var(--sb-text-muted);
+}
+
+.version-badge {
+    position: absolute;
+    /* Adjust based on screenshot: seemingly vertically aligned with stats or buttons, far right */
+    right: 20px;
+    bottom: 120px;
+    /* Approximate */
+    display: flex;
+    align-items: flex-start;
+    gap: 6px;
+    opacity: 1;
+}
+
+.version-label {
+    font-size: 0.8rem;
+    color: var(--sb-text-muted);
+    margin-top: 10px;
+}
+
+.version-number {
+    font-size: 5rem;
+    font-weight: 800;
+    line-height: 1;
+    color: #fff;
+    letter-spacing: -0.05em;
+    background: linear-gradient(180deg, #FFFFFF 0%, rgba(255, 255, 255, 0.5) 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}

@@ -1,0 +1,104 @@
+.header {
+    position: sticky;
+    top: 0;
+    z-index: 50;
+    padding: 16px 24px;
+    /* background: rgba(2, 6, 23, 0.8);  Optional: backdrop blur */
+    /* backdrop-filter: blur(8px); */
+    border-bottom: 1px solid rgba(109, 106, 106, 0.884);
+}
+
+.header-inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    max-width: 1300px;
+    margin: 0 auto;
+}
+
+.logo-section {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-weight: 800;
+    font-size: 1.1rem;
+    color: var(--sb-text);
+    cursor: pointer;
+}
+
+.logo-icon {
+    background: var(--sb-pink);
+    color: white;
+    width: 24px;
+    height: 24px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 4px;
+    font-size: 0.9rem;
+}
+
+.nav-links {
+    display: flex;
+    gap: 24px;
+    font-size: 0.9rem;
+    font-weight: 600;
+    margin-left: 32px;
+}
+
+.nav-links a:hover {
+    color: var(--sb-blue);
+}
+
+.nav-highlight {
+    /* Arrows styles if needed */
+}
+
+.header-right {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.github-stats {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 0.85rem;
+    font-weight: 600;
+    border: 1px solid var(--sb-border);
+    padding: 6px 12px;
+    border-radius: 999px;
+    background: rgba(255, 255, 255, 0.05);
+    cursor: pointer;
+}
+
+.search-bar {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 6px 12px;
+    border: 1px solid var(--sb-border);
+    border-radius: 999px;
+    color: var(--sb-text-muted);
+    font-size: 0.85rem;
+    cursor: text;
+    min-width: 140px;
+}
+
+.search-bar kbd {
+    background: rgba(110, 107, 107, 0.1);
+    padding: 2px 6px;
+    border-radius: 4px;
+    font-size: 0.75rem;
+    margin-left: auto;
+}
+
+.btn-get-started-small {
+    background: #fff;
+    color: #000;
+    padding: 8px 16px;
+    border-radius: 999px;
+    font-weight: 700;
+    font-size: 0.85rem;
+}

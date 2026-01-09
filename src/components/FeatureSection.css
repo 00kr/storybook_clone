@@ -1,0 +1,132 @@
+.feature-section {
+    width: 100%;
+    max-width: 1300px;
+    margin: 0 auto;
+    padding: 60px 24px;
+    color: var(--sb-text);
+}
+
+/* Brands Row */
+.brands-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 32px;
+    padding-bottom: 40px;
+    opacity: 1;
+    /* Muted look like screenshot */
+}
+
+.brand-item {
+    font-weight: 700;
+    font-size: 1.2rem;
+    color: var(--sb-text-muted);
+    /* filter: grayscale(100%);  Users images might already be styled/colored */
+    opacity: 0.6;
+    transition: opacity 0.2s;
+    display: flex;
+    align-items: center;
+}
+
+.brand-item img {
+    max-height: 40px;
+    /* Restrict height */
+    width: auto;
+    display: block;
+}
+
+.brand-item:hover {
+    opacity: 1;
+}
+
+/* Divider */
+.feature-divider {
+    width: 100%;
+    height: 1px;
+    background: rgba(255, 255, 255, 0.1);
+    margin-bottom: 60px;
+}
+
+/* Content Area */
+.feature-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 60px;
+}
+
+.feature-heading h2 {
+    font-size: 3rem;
+    /* Large heading */
+    font-weight: 800;
+    line-height: 1.1;
+    max-width: 500px;
+    margin: 0;
+    /* Optional gradient if needed, keeping white for now */
+    color: #fff;
+}
+
+.feature-description {
+    max-width: 500px;
+    padding-top: 10px;
+    /* Align visually with top of H2 */
+}
+
+.feature-description p {
+    font-size: 1.125rem;
+    line-height: 1.6;
+    color: var(--sb-text-muted);
+    margin-bottom: 40px;
+    font-weight: 400;
+}
+
+/* Made For Section */
+.made-for-section {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.made-for-label {
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 1px;
+    color: var(--sb-text-muted);
+    text-transform: uppercase;
+}
+
+.framework-icons {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.framework-icon {
+    width: 32px;
+    height: 32px;
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 4px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.6rem;
+    color: var(--sb-text-muted);
+    cursor: pointer;
+    overflow: hidden;
+    /* Ensure image stays in bounds */
+}
+
+.framework-icon img {
+    width: 60%;
+    height: 60%;
+    object-fit: contain;
+}
+
+.framework-counter {
+    font-size: 0.9rem;
+    color: var(--sb-text-muted);
+    font-weight: 600;
+    margin-left: 8px;
+}

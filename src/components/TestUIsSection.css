@@ -1,0 +1,113 @@
+.test-uis-section {
+    width: 100%;
+    max-width: 1300px;
+    margin: 0 auto;
+    padding: 80px 24px 100px;
+    color: var(--sb-text);
+}
+
+.test-uis-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 60px;
+    gap: 40px;
+}
+
+.test-uis-header h2 {
+    font-size: 2.5rem;
+    font-weight: 700;
+    line-height: 1.2;
+    color: #fff;
+    max-width: 400px;
+}
+
+.test-uis-header p {
+    font-size: 1.1rem;
+    line-height: 1.6;
+    color: var(--sb-text-muted);
+    max-width: 600px;
+}
+
+/* Content Grid */
+.test-uis-content {
+    display: flex;
+    gap: 40px;
+}
+
+.test-uis-preview {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.preview-image {
+    width: 100%;
+    height: auto;
+    max-width: 500px;
+    border-radius: 12px;
+}
+
+/* List Column */
+.test-uis-list {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.test-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 20px;
+    padding: 20px;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 8px;
+    cursor: pointer;
+    transition: border-color 0.2s, background 0.2s;
+}
+
+.test-item:hover {
+    background: rgba(255, 255, 255, 0.05);
+}
+
+.test-item.active {
+    border-color: var(--sb-blue);
+    background: rgba(30, 167, 253, 0.05);
+    /* Slight blue tint */
+}
+
+.test-icon-wrapper {
+    background: rgba(255, 255, 255, 0.1);
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+.test-icon {
+    font-size: 1.2rem;
+}
+
+/* Active Icon Styling (Blue) */
+.test-item.active .test-icon-wrapper {
+    background: var(--sb-blue);
+    color: #fff;
+}
+
+.test-info h3 {
+    font-size: 1rem;
+    font-weight: 700;
+    color: #fff;
+    margin-bottom: 6px;
+}
+
+.test-info p {
+    font-size: 0.9rem;
+    color: var(--sb-text-muted);
+    line-height: 1.5;
+}
